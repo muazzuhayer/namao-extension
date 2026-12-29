@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Namao</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/48.png" alt="" width="24" height="24">
+    <h1>Namao</h1>
+    <span id="site"></span>
+  </header>
+  <section id="jobs" aria-label="Downloads" hidden></section>
+  <nav id="filters" aria-label="File type"></nav>
+  <main id="list" tabindex="-1"></main>
+  <footer>
+    <form id="paste">
+      <label for="link">Download from a link</label>
+      <div class="field">
+        <input id="link" type="url" placeholder="https://" required autocomplete="off">
+        <button class="button" type="submit">Download</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <p class="note">Only save files you have the right to keep.</p>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

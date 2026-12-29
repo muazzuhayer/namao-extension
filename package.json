@@ -1,0 +1,10 @@
+{
+  "name": "namao",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/media-lib.js --bundle --format=esm --target=chrome120 --outfile=extension/lib/media.js"
+  },
+  "dependencies": { "mediabunny": "1.66.8" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
